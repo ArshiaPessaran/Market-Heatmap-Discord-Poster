@@ -1,0 +1,7 @@
+playwright
+pystray
+Pillow
+requests
+schedule
+pytz
+pyinstaller
